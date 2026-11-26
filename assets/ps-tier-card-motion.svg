@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="72" viewBox="0 0 228 72" role="img" aria-labelledby="tier-title">
+  <title id="tier-title">Pirite · solved.ac PS 티어 Silver I</title>
+  <style>
+    svg {
+      --panel: #f6f8fa;
+      --border: #d1d9e0;
+      --ink: #24292f;
+      --muted: #57606a;
+      --shield: #d2dde9;
+      --dot: #51667d;
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #161b22;
+        --border: #3d444d;
+        --ink: #e6edf3;
+        --muted: #9da9b7;
+        --shield: #c3d0df;
+        --dot: #c7d7e8;
+      }
+    }
+
+    .panel { fill: var(--panel); stroke: var(--border); }
+    .shield { fill: var(--shield); }
+    .division { fill: #263749; font-size: 16px; font-weight: 700; }
+    .label { fill: var(--muted); font-size: 11px; }
+    .tier { fill: var(--ink); font-size: 17px; font-weight: 700; }
+    .dot { fill: var(--dot); opacity: .34; transform-box: fill-box; transform-origin: center; }
+
+    .dot { animation: ps-sweep 255ms ease-in-out var(--delay) 1; }
+
+    @keyframes ps-sweep {
+      0%, 100% { opacity: .34; transform: scale(1); }
+      38% { opacity: 1; transform: scale(1.38); }
+    }
+  </style>
+
+  <rect class="panel" x=".5" y=".5" width="227" height="71" rx="6"/>
+  <path class="shield" d="M13 10h29v22.7L27.5 42 13 32.7z"/>
+  <text class="division" x="27.5" y="30" text-anchor="middle">I</text>
+  <text class="label" x="53" y="24">PS · solved.ac</text>
+  <text class="tier" x="53" y="42">Silver I</text>
+  <text class="label" x="214" y="24" text-anchor="end">Pirite</text>
+
+  <g aria-hidden="true">
+    <circle class="dot" cx="20" cy="58" r="2" style="--delay: 0ms"/>
+    <circle class="dot" cx="35.7" cy="58" r="2" style="--delay: 68ms"/>
+    <circle class="dot" cx="51.3" cy="58" r="2" style="--delay: 136ms"/>
+    <circle class="dot" cx="67" cy="58" r="2" style="--delay: 204ms"/>
+    <circle class="dot" cx="82.7" cy="58" r="2" style="--delay: 272ms"/>
+    <circle class="dot" cx="98.3" cy="58" r="2" style="--delay: 340ms"/>
+    <circle class="dot" cx="114" cy="58" r="2" style="--delay: 408ms"/>
+    <circle class="dot" cx="129.7" cy="58" r="2" style="--delay: 476ms"/>
+    <circle class="dot" cx="145.3" cy="58" r="2" style="--delay: 544ms"/>
+    <circle class="dot" cx="161" cy="58" r="2" style="--delay: 612ms"/>
+    <circle class="dot" cx="176.7" cy="58" r="2" style="--delay: 680ms"/>
+    <circle class="dot" cx="192.3" cy="58" r="2" style="--delay: 748ms"/>
+    <circle class="dot" cx="208" cy="58" r="2" style="--delay: 816ms"/>
+  </g>
+</svg>

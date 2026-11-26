@@ -11,7 +11,12 @@
 
 **취미 분야** · `#PS` `#Game` `#AI서비스 개발`
 
-[![solved.ac PS 티어 · Silver I (Pirite)](./assets/ps-tier-card.svg)](https://solved.ac/u/Pirite)
+<a href="https://solved.ac/u/Pirite">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/ps-tier-card-motion.svg">
+    <img src="./assets/ps-tier-card.svg" alt="solved.ac PS 티어 · Silver I (Pirite)" width="228" height="72">
+  </picture>
+</a>
 
 <h2><samp>⣀⣤⣶</samp> 기술 스택</h2>
 
