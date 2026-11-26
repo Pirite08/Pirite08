@@ -1,29 +1,42 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-  <img alt="Pirite08, 금빛이 비치는 유리 결정" src="./assets/banner-light.png" width="100%">
-</picture>
+<pre>
+⣏⣉⠆⢹⠁⣏⣉⠆⢹⠁⠉⡏⠁⣏⣉⠁⡎⠉⡆⢎⣉⠆
+⠇⠀⠀⠼⠄⠇⠑⠄⠼⠄⠀⠇⠀⠧⠤⠄⠣⠤⠃⠣⠤⠃
+</pre>
 
-강화학습으로 제어 문제를 공부하고, 계산 결과를 재현할 수 있는 도구를 만듭니다.
+**Pirite08**
 
-## 탐구 주제
+<h2><samp>⠉⠛⠿</samp> 관심 분야</h2>
 
-- **오프라인 강화학습** · 드론 시뮬레이션에서 외란 이후의 제어 성능
-- **프로그래밍 언어** · 금융 규칙을 코드로 표현하고 계산 결과를 재현하는 방법
+**주 관심 분야** · `#RL` `#XRL` `#AI`
 
-## 구현·검증 경험
+**취미 분야** · `#PS` `#Game` `#AI서비스 개발`
 
-- **Python · Unity ML-Agents** · 강화학습 실험 환경 구성과 정책 평가
-- **Go · SQLite** · 인터프리터 구현과 트랜잭션 처리
-- **JavaScript · Figma** · 플러그인 구현과 프로토타입 경로 분석
+[![solved.ac PS 티어 · Silver I (Pirite)](./assets/ps-tier-card.svg)](https://solved.ac/u/Pirite)
 
-## 대회 성과
+<h2><samp>⣀⣤⣶</samp> 기술 스택</h2>
+
+**언어**<br>
+<kbd>Python</kbd> <kbd>C</kbd> <kbd>MATLAB</kbd> <kbd>Go</kbd> <kbd>JavaScript</kbd> <kbd>R</kbd>
+
+**데이터베이스**<br>
+<kbd>SQLite</kbd>
+
+**제작 도구**<br>
+<kbd>Unity</kbd> <kbd>Figma</kbd>
+
+**자주 쓰는 에이전트**<br>
+<kbd>Codex</kbd> <kbd>GPT</kbd>
+
+<h2><samp>⠿⠛⠉</samp> 대회 성과</h2>
 
 ### 2026
 
 - 학교안전사고 데이터 분석·활용 경진대회 (고등 부문) · **최우수상** (국가데이터처장상)
 - SW미래채움 고교 AI·SW 챌린지 · **우수상** (정보통신산업진흥원 원장상)
 - NYPC Rookie Track · **본선 39위**
+
+<details>
+<summary>2024–2025 대회 성과 4건</summary>
 
 ### 2025
 
@@ -34,3 +47,5 @@
 ### 2024
 
 - 대한민국 청소년 창업경진대회 · **우수상**
+
+</details>
