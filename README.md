@@ -39,6 +39,7 @@
 
 - SW미래채움 고교 AI·SW 챌린지 · **우수상** (정보통신산업진흥원 원장상)
 - NYPC Rookie Track · **본선 39위**
+- Naver Connect Robotics Cup 32강 진출 (예선 통과)
 
 <details>
 <summary>이전 대회 성과 · 2024–2025년 4건</summary>
