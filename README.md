@@ -12,10 +12,7 @@
 **취미 분야** · `#PS` `#Game` `#AI서비스 개발`
 
 <a href="https://solved.ac/u/Pirite">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/ps-tier-card-motion.svg">
-    <img src="./assets/ps-tier-card.svg" alt="Pirite의 solved.ac 티어 카드" width="228" height="72">
-  </picture>
+  [![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=Pirite)](https://solved.ac/Pirite)
 </a>
 
 <h2><samp>⣀⣤⣶</samp> 기술 스택</h2>
