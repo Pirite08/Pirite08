@@ -11,9 +11,7 @@
 
 **취미 분야** · `#PS` `#Game` `#AI서비스 개발`
 
-<a href="https://solved.ac/u/Pirite">
-  [![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=Pirite)](https://solved.ac/Pirite)
-</a>
+[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=Pirite)](https://solved.ac/Pirite)
 
 <h2><samp>⣀⣤⣶</samp> 기술 스택</h2>
 
