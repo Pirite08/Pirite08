@@ -1,0 +1,39 @@
+name: Update PS tier card
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: update-ps-tier
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the profile
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Refresh the solved.ac tier
+        run: python3 scripts/update_ps_tier.py
+
+      - name: Publish changed cards
+        shell: bash
+        run: |
+          git add -- assets/ps-tier-card.svg assets/ps-tier-card-motion.svg
+          if git diff --cached --quiet; then
+            echo 'Both cards are up to date.'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Update solved.ac tier card'
+          git push origin HEAD:main

@@ -14,34 +14,39 @@
 <a href="https://solved.ac/u/Pirite">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/ps-tier-card-motion.svg">
-    <img src="./assets/ps-tier-card.svg" alt="solved.ac PS 티어 · Silver I (Pirite)" width="228" height="72">
+    <img src="./assets/ps-tier-card.svg" alt="Pirite의 solved.ac 티어 카드" width="228" height="72">
   </picture>
 </a>
 
 <h2><samp>⣀⣤⣶</samp> 기술 스택</h2>
 
-**언어**<br>
-<kbd>Python</kbd> <kbd>C</kbd> <kbd>MATLAB</kbd> <kbd>Go</kbd> <kbd>JavaScript</kbd> <kbd>R</kbd>
+**프로그래밍 · 수치 계산**
 
-**데이터베이스**<br>
-<kbd>SQLite</kbd>
+<img src="https://skillicons.dev/icons?i=py,c,go,js,matlab,r&amp;theme=dark" alt="프로그래밍 및 수치 계산 기술 로고" width="289"><br>
+<sub>Python · C · Go · JavaScript · MATLAB · R</sub>
 
-**제작 도구**<br>
-<kbd>Unity</kbd> <kbd>Figma</kbd>
+**데이터베이스 · 제작 도구**
 
-**자주 쓰는 에이전트**<br>
-<kbd>Codex</kbd> <kbd>GPT</kbd>
+<img src="https://skillicons.dev/icons?i=sqlite,unity,figma&amp;theme=dark" alt="데이터베이스 및 제작 도구 로고" width="141"><br>
+<sub>SQLite · Unity · Figma</sub>
+
+**자주 쓰는 AI 도구**
+
+![Codex](https://img.shields.io/badge/Codex-242938?style=for-the-badge)
+![GPT](https://img.shields.io/badge/GPT-242938?style=for-the-badge)
 
 <h2><samp>⠿⠛⠉</samp> 대회 성과</h2>
 
 ### 2026
 
-- 학교안전사고 데이터 분석·활용 경진대회 (고등 부문) · **최우수상** (국가데이터처장상)
+> **최우수상 · 국가데이터처장상**<br>
+> 학교안전사고 데이터 분석·활용 경진대회 (고등 부문)
+
 - SW미래채움 고교 AI·SW 챌린지 · **우수상** (정보통신산업진흥원 원장상)
 - NYPC Rookie Track · **본선 39위**
 
 <details>
-<summary>2024–2025 대회 성과 4건</summary>
+<summary>이전 대회 성과 · 2024–2025년 4건</summary>
 
 ### 2025
 
