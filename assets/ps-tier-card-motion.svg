@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="228" height="72" viewBox="0 0 228 72" role="img" aria-labelledby="tier-title">
-  <title id="tier-title">Pirite · solved.ac PS 티어 Silver I</title>
+  <title id="tier-title">Pirite · solved.ac PS 티어 Gold V</title>
   <style>
     svg {
       --panel: #f6f8fa;
@@ -39,9 +39,9 @@
 
   <rect class="panel" x=".5" y=".5" width="227" height="71" rx="6"/>
   <path class="shield" d="M13 10h29v22.7L27.5 42 13 32.7z"/>
-  <text class="division" x="27.5" y="30" text-anchor="middle">I</text>
+  <text class="division" x="27.5" y="30" text-anchor="middle">V</text>
   <text class="label" x="53" y="24">PS · solved.ac</text>
-  <text class="tier" x="53" y="42">Silver I</text>
+  <text class="tier" x="53" y="42">Gold V</text>
   <text class="label" x="214" y="24" text-anchor="end">Pirite</text>
 
   <g aria-hidden="true">
